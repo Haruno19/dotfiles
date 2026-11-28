@@ -12,6 +12,15 @@
     </td>
   </tr>
   <tr></table>
+  <table align="center"><tr>
+    <td>
+        <a href="https://github.com/Haruno19/actual-dotfiles"> <b>Current MacOS dotfiles</b> </a>
+    </td>
+    <td>
+        <a href="https://github.com/Haruno19/linux-dotfiles"> <b>Current Linux dotfiles</b> </a>
+    </td>
+  </tr>
+  <tr></table>
   <br>
   <h6 align="center"> <i>Click on the images to get to the dotfiles </i></h6>
   <!--<table align="center"><tr>
